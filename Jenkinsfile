@@ -35,7 +35,7 @@ pipeline {
             steps {
 
             sh """
-            docker build -t ranjithkumar0799/backend:${appVersion}
+            docker build -t ranjithkumar0799/backend:${appVersion} .
             docker images
             """
 
